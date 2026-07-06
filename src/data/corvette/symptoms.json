@@ -1,0 +1,16 @@
+[
+  { "query": "optispark failure", "partIds": ["lt1-optispark"], "vehicleId": "corvette-c4" },
+  { "query": "stalling when hot", "partIds": ["lt1-optispark", "lt1-pcm", "lt1-coolant-sensor"], "vehicleId": "corvette-c4" },
+  { "query": "misfire under load", "partIds": ["lt1-optispark", "lt1-maf", "lt1-intake"], "vehicleId": "corvette-c4" },
+  { "query": "battery drain", "partIds": ["lt1-battery", "lt1-alternator"], "vehicleId": "corvette-c4" },
+  { "query": "low oil pressure hot", "partIds": ["lt1-water-pump"], "vehicleId": "corvette-c4" },
+  { "query": "overheating at idle", "partIds": ["lt1-radiator", "lt1-water-pump", "lt1-coolant-sensor"], "vehicleId": "corvette-c4" },
+  { "query": "idle surge", "partIds": ["lt1-throttle-body", "lt1-maf", "lt1-intake"], "vehicleId": "corvette-c4" },
+  { "query": "lean code both banks", "partIds": ["lt1-maf", "lt1-intake"], "vehicleId": "corvette-c4" },
+  { "query": "no start after rain", "partIds": ["lt1-optispark", "lt1-pcm"], "vehicleId": "corvette-c4" },
+  { "query": "charging system", "partIds": ["lt1-alternator", "lt1-battery"], "vehicleId": "corvette-c4" },
+  { "query": "AC not cold", "partIds": ["lt1-ac-compressor", "lt1-radiator"], "vehicleId": "corvette-c4" },
+  { "query": "power steering whine", "partIds": ["lt1-ps-pump"], "vehicleId": "corvette-c4" },
+  { "query": "fans not running", "partIds": ["lt1-radiator", "lt1-coolant-sensor"], "vehicleId": "corvette-c4" },
+  { "query": "coolant leak", "partIds": ["lt1-water-pump", "lt1-radiator"], "vehicleId": "corvette-c4" }
+]

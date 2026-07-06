@@ -1,0 +1,55 @@
+[
+  {
+    "id": "engine-bay",
+    "vehicleId": "corvette-c4",
+    "name": "Engine Bay",
+    "component": "CorvetteEngineBay",
+    "available": true,
+    "hotspots": [
+      { "partId": "lt1-optispark", "shape": "rect", "coords": [38, 52, 12, 14], "labelPosition": { "x": 44, "y": 50 } },
+      { "partId": "lt1-alternator", "shape": "rect", "coords": [8, 38, 14, 18], "labelPosition": { "x": 15, "y": 36 } },
+      { "partId": "lt1-water-pump", "shape": "rect", "coords": [52, 48, 12, 16], "labelPosition": { "x": 58, "y": 46 } },
+      { "partId": "lt1-radiator", "shape": "rect", "coords": [72, 30, 22, 40], "labelPosition": { "x": 83, "y": 28 } },
+      { "partId": "lt1-throttle-body", "shape": "rect", "coords": [42, 28, 14, 12], "labelPosition": { "x": 49, "y": 26 } },
+      { "partId": "lt1-maf", "shape": "rect", "coords": [28, 22, 14, 10], "labelPosition": { "x": 35, "y": 20 } },
+      { "partId": "lt1-pcm", "shape": "rect", "coords": [78, 58, 16, 14], "labelPosition": { "x": 86, "y": 56 } },
+      { "partId": "lt1-battery", "shape": "rect", "coords": [4, 58, 12, 14], "labelPosition": { "x": 10, "y": 56 } },
+      { "partId": "lt1-ps-pump", "shape": "rect", "coords": [20, 42, 12, 14], "labelPosition": { "x": 26, "y": 40 } },
+      { "partId": "lt1-ac-compressor", "shape": "rect", "coords": [22, 56, 14, 14], "labelPosition": { "x": 29, "y": 54 } },
+      { "partId": "lt1-intake", "shape": "rect", "coords": [36, 32, 28, 18], "labelPosition": { "x": 50, "y": 30 } },
+      { "partId": "lt1-coolant-sensor", "shape": "circle", "coords": [62, 44, 4], "labelPosition": { "x": 66, "y": 42 } }
+    ]
+  },
+  {
+    "id": "undercarriage",
+    "vehicleId": "corvette-c4",
+    "name": "Undercarriage",
+    "component": "Placeholder",
+    "available": false,
+    "hotspots": []
+  },
+  {
+    "id": "interior",
+    "vehicleId": "corvette-c4",
+    "name": "Interior",
+    "component": "Placeholder",
+    "available": false,
+    "hotspots": []
+  },
+  {
+    "id": "suspension",
+    "vehicleId": "corvette-c4",
+    "name": "Suspension",
+    "component": "Placeholder",
+    "available": false,
+    "hotspots": []
+  },
+  {
+    "id": "electrical",
+    "vehicleId": "corvette-c4",
+    "name": "Electrical",
+    "component": "Placeholder",
+    "available": false,
+    "hotspots": []
+  }
+]

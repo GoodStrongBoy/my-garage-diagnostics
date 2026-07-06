@@ -1,0 +1,9 @@
+[
+  { "query": "shifting issues", "partIds": ["460-carb"], "vehicleId": "f250-hd" },
+  { "query": "hard hot start", "partIds": ["460-carb", "460-distributor"], "vehicleId": "f250-hd" },
+  { "query": "no spark", "partIds": ["460-distributor"], "vehicleId": "f250-hd" },
+  { "query": "fuel in oil", "partIds": ["460-fuel-pump"], "vehicleId": "f250-hd" },
+  { "query": "battery drain", "partIds": ["460-distributor"], "vehicleId": "f250-hd" },
+  { "query": "stalling", "partIds": ["460-carb", "460-distributor", "460-fuel-pump"], "vehicleId": "f250-hd" },
+  { "query": "rough idle", "partIds": ["460-carb"], "vehicleId": "f250-hd" }
+]

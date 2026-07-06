@@ -1,0 +1,42 @@
+[
+  {
+    "id": "engine-bay",
+    "vehicleId": "f250-hd",
+    "name": "Engine Bay",
+    "component": "Placeholder",
+    "available": false,
+    "hotspots": []
+  },
+  {
+    "id": "undercarriage",
+    "vehicleId": "f250-hd",
+    "name": "Undercarriage",
+    "component": "Placeholder",
+    "available": false,
+    "hotspots": []
+  },
+  {
+    "id": "interior",
+    "vehicleId": "f250-hd",
+    "name": "Interior",
+    "component": "Placeholder",
+    "available": false,
+    "hotspots": []
+  },
+  {
+    "id": "suspension",
+    "vehicleId": "f250-hd",
+    "name": "Suspension",
+    "component": "Placeholder",
+    "available": false,
+    "hotspots": []
+  },
+  {
+    "id": "electrical",
+    "vehicleId": "f250-hd",
+    "name": "Electrical",
+    "component": "Placeholder",
+    "available": false,
+    "hotspots": []
+  }
+]

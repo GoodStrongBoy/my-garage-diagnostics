@@ -1,0 +1,24 @@
+[
+  {
+    "id": "corvette-c4",
+    "name": "1992 Corvette C4",
+    "year": 1992,
+    "make": "Chevrolet",
+    "model": "Corvette C4",
+    "engine": "LT1 5.7L V8",
+    "transmission": "6-Speed Manual (ZF)",
+    "accentColor": "#e85d04",
+    "route": "/corvette"
+  },
+  {
+    "id": "f250-hd",
+    "name": "1997 F-250 HD 4x4",
+    "year": 1997,
+    "make": "Ford",
+    "model": "F-250 HD",
+    "engine": "7.5L 460 V8",
+    "transmission": "5-Speed Manual (ZF S5-42)",
+    "accentColor": "#3b82f6",
+    "route": "/f250"
+  }
+]

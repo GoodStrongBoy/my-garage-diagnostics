@@ -1,0 +1,425 @@
+[
+  {
+    "id": "lt1-optispark",
+    "vehicleId": "corvette-c4",
+    "name": "Optispark Distributor",
+    "description": "The Optispark is an optical ignition distributor mounted on the front of the LT1 cam-driven housing. It uses a slotted disc and optical sensor instead of a traditional mechanical distributor. On C4 Corvettes it is notoriously failure-prone due to moisture intrusion and inadequate venting.",
+    "commonIssues": [
+      "Intermittent stalling and no-start when hot or after rain",
+      "Misfires under load (P0300 series codes)",
+      "Moisture intrusion through vent holes or rear seal",
+      "Drive bearing failure causing erratic timing signal",
+      "Corrosion on optical sensor connector"
+    ],
+    "diagnosticSteps": [
+      "Check for stored codes P0335-P0344 (cam/crank correlation and ignition reference)",
+      "Inspect vent tube routing — must vent to dry area, not into intake or cowl splash zone",
+      "Remove Optispark cap and inspect for moisture, corrosion, or burnt optical disc",
+      "Check 4-pin connector at rear of distributor for green corrosion",
+      "Monitor timing advance with scan tool while revving — erratic advance indicates sensor failure",
+      "Perform spark test at plugs; weak or absent spark on multiple cylinders points to Optispark"
+    ],
+    "maintenanceTips": [
+      "Apply dielectric grease to connector pins during any service",
+      "Replace vent hose if cracked or routed incorrectly",
+      "Consider vented Optispark cap or aftermarket vent kit",
+      "Replace as preventive maintenance every 50,000–80,000 miles on daily drivers"
+    ],
+    "specs": [
+      { "label": "Cap Torque", "value": "18 lb-ft (cap screws)" },
+      { "label": "Ignition Timing", "value": "6° BTDC @ 1000 RPM (warm, EST connected)" },
+      { "label": "Replacement Interval", "value": "50,000–80,000 mi (preventive)" },
+      { "label": "Vent Hose", "value": "3/8\" ID routed to dry zone behind engine" }
+    ],
+    "resources": [
+      { "title": "CorvetteForum — Optispark FAQ", "url": "https://www.corvetteforum.com/forums/c4-tech-performance/" },
+      { "title": "LT1 Optispark Vent Mod Guide", "url": "https://www.shbox.com/1/optispark.html" }
+    ],
+    "tags": ["ignition", "optispark", "stalling", "misfire", "no start", "moisture", "distributor"]
+  },
+  {
+    "id": "lt1-alternator",
+    "vehicleId": "corvette-c4",
+    "name": "Alternator",
+    "description": "The LT1 uses a CS130D alternator (105–140A depending on RPO) mounted on the driver-side cylinder head. It charges the system and powers all electrical loads. Belt routing on the C4 LT1 passes over the alternator, water pump, and A/C compressor.",
+    "commonIssues": [
+      "Gradual battery drain — diode failure or worn brushes",
+      "Squealing under load — glazed or misaligned serpentine belt",
+      "Intermittent charge light — loose B+ connection at junction stud",
+      "Overcharging after regulator failure (14.8V+)",
+      "Bearing whine that increases with RPM"
+    ],
+    "diagnosticSteps": [
+      "Measure battery voltage: engine off (12.4–12.6V), running (13.8–14.4V)",
+      "Load test alternator with headlights, blower on high, and A/C — voltage should stay above 13.5V",
+      "Inspect serpentine belt for glazing, cracks, or incorrect routing",
+      "Check B+ stud torque and ground strap from engine to firewall",
+      "Use amp clamp on B+ cable to verify output under load"
+    ],
+    "maintenanceTips": [
+      "Replace serpentine belt every 60,000 miles or at first sign of cracking",
+      "Clean and tighten B+ and ground connections annually",
+      "CS130D rebuild kits available; full replacement often more reliable"
+    ],
+    "specs": [
+      { "label": "Output", "value": "105A (base) / 140A (optional)" },
+      { "label": "B+ Stud Torque", "value": "15–18 lb-ft" },
+      { "label": "Belt Type", "value": "6-rib serpentine, 57.5\" effective length" },
+      { "label": "Charge Voltage", "value": "13.8–14.4V at operating temp" }
+    ],
+    "resources": [
+      { "title": "CorvetteForum — Charging System", "url": "https://www.corvetteforum.com/forums/c4-tech-performance/" }
+    ],
+    "tags": ["charging", "alternator", "battery drain", "electrical", "belt", "voltage"]
+  },
+  {
+    "id": "lt1-water-pump",
+    "vehicleId": "corvette-c4",
+    "name": "Water Pump",
+    "description": "The LT1 uses reverse-flow cooling with a water pump mounted on the front of the engine. The pump circulates coolant through the heads first, then the block. The weep hole on the bottom indicates seal failure when dripping coolant is present.",
+    "commonIssues": [
+      "Coolant drip from weep hole — shaft seal failure",
+      "Overheating in traffic — fan relay or low coolant level",
+      "Impeller erosion on high-mileage pumps",
+      "Leaking gasket at pump-to-block interface",
+      "Bearing play causing belt squeal"
+    ],
+    "diagnosticSteps": [
+      "Inspect weep hole below pulley for coolant residue",
+      "Check coolant level in surge tank (cold, between MIN/MAX)",
+      "Verify both fans engage when A/C is on or coolant exceeds ~228°F",
+      "Pressure test cooling system to 15 psi and inspect for external leaks",
+      "Check thermostat operation — should open by 195°F (stock stat)"
+    ],
+    "maintenanceTips": [
+      "Use Dex-Cool compatible coolant (50/50 premix recommended)",
+      "Replace pump at timing chain service (~100,000 mi) as preventive measure",
+      "Flush cooling system every 5 years regardless of mileage"
+    ],
+    "specs": [
+      { "label": "Pump Bolt Torque", "value": "37 lb-ft" },
+      { "label": "Coolant Type", "value": "Dex-Cool (orange) 50/50" },
+      { "label": "System Capacity", "value": "~12.5 quarts total" },
+      { "label": "Thermostat", "value": "195°F (stock)" }
+    ],
+    "resources": [
+      { "title": "SHBOX — LT1 Cooling System", "url": "https://www.shbox.com/1/lt1_cooling.html" }
+    ],
+    "tags": ["cooling", "water pump", "overheating", "coolant leak", "weep hole", "fans"]
+  },
+  {
+    "id": "lt1-radiator",
+    "vehicleId": "corvette-c4",
+    "name": "Radiator & Cooling Fans",
+    "description": "The C4 LT1 uses a dual-pass aluminum radiator with two electric fans controlled by the PCM via fan relays. The fans have two speeds (low and high) triggered by coolant temperature and A/C demand.",
+    "commonIssues": [
+      "Fans not engaging — failed relay, fuse, or coolant temp sensor",
+      "Overheating at idle but fine on highway — fan or airflow issue",
+      "Clogged radiator fins reducing heat rejection",
+      "Cracked plastic end tanks on original radiators",
+      "A/C on but passenger fan not running — relay or wiring"
+    ],
+    "diagnosticSteps": [
+      "With engine at operating temp, verify low-speed fans kick on around 228°F",
+      "Turn A/C on — at least one fan should run immediately",
+      "Swap fan relays (they are identical) to isolate relay failure",
+      "Check fuse #5 (10A) and #8 (30A) in interior fuse block",
+      "Inspect radiator fins for debris, bent fins, or external corrosion"
+    ],
+    "maintenanceTips": [
+      "Clean radiator fins annually with low-pressure water or compressed air",
+      "Replace fan relays preventively — they are inexpensive and common failure points",
+      "Consider aluminum replacement radiator if original end tanks are cracked"
+    ],
+    "specs": [
+      { "label": "Fan On Temp (low)", "value": "~228°F coolant temp" },
+      { "label": "Fan Relay Location", "value": "Underhood relay center, slots 4 & 5" },
+      { "label": "Radiator Cap", "value": "15–16 psi" },
+      { "label": "Fan Fuse", "value": "30A (BATT fuse, underhood)" }
+    ],
+    "resources": [
+      { "title": "CorvetteForum — Fan Relay Diagnosis", "url": "https://www.corvetteforum.com/forums/c4-tech-performance/" }
+    ],
+    "tags": ["cooling", "radiator", "fans", "overheating", "relay", "idle overheat"]
+  },
+  {
+    "id": "lt1-throttle-body",
+    "vehicleId": "corvette-c4",
+    "name": "Throttle Body & TPS",
+    "description": "The LT1 throttle body houses the throttle position sensor (TPS), idle air control (IAC) valve, and MAP sensor (on 1994+ LT1; C4 1992 uses MAF primarily). Carbon buildup and TPS wear cause idle and drivability complaints.",
+    "commonIssues": [
+      "High or surging idle — carboned IAC passage or stuck IAC pintle",
+      "Hesitation off idle — TPS voltage sweep out of spec",
+      "Code P0505/P0506/P0507 — IAC system faults",
+      "Sticking throttle plate from carbon deposits",
+      "TPS intermittent — voltage dropouts on scan data"
+    ],
+    "diagnosticSteps": [
+      "Read IAC counts with scan tool — normal idle is 30–50 counts",
+      "Monitor TPS voltage: ~0.54V closed, smooth sweep to ~4.5V WOT",
+      "Remove IAC and clean passage with throttle body cleaner",
+      "Check for vacuum leaks at intake gaskets and PCV hoses",
+      "Perform idle learn procedure after cleaning (disconnect battery 30 sec)"
+    ],
+    "maintenanceTips": [
+      "Clean throttle body and IAC passage every 30,000 miles",
+      "Never spray cleaner directly into IAC motor — remove first",
+      "Replace TPS if voltage has dead spots in sweep"
+    ],
+    "specs": [
+      { "label": "TPS Closed Voltage", "value": "0.50–0.58V" },
+      { "label": "TPS WOT Voltage", "value": "4.4–4.8V" },
+      { "label": "IAC Idle Counts", "value": "30–50 (warm, in gear)" },
+      { "label": "TB Bolt Torque", "value": "89 lb-in" }
+    ],
+    "resources": [
+      { "title": "SHBOX — LT1 Idle Troubleshooting", "url": "https://www.shbox.com/1/idle.html" }
+    ],
+    "tags": ["idle", "throttle body", "TPS", "IAC", "surge", "hesitation", "drivability"]
+  },
+  {
+    "id": "lt1-maf",
+    "vehicleId": "corvette-c4",
+    "name": "MAF Sensor",
+    "description": "The Mass Airflow sensor measures incoming air and reports grams/second to the PCM. The LT1 MAF is located in the intake duct between the air filter and throttle body. Contamination is the most common cause of drivability issues.",
+    "commonIssues": [
+      "Lean codes P0171/P0174 — dirty or contaminated hot wire",
+      "Stalling on deceleration — oil contamination from oiled reusable filter",
+      "Rough idle after air filter upgrade without MAF recalibration",
+      "MAF sensor connector corrosion",
+      "Hesitation and poor fuel economy"
+    ],
+    "diagnosticSteps": [
+      "Log MAF grams/sec at idle — expect 3–6 g/s warm",
+      "At 2500 RPM steady state, MAF should read proportionally (~15–25 g/s)",
+      "Inspect duct for cracks or unmetered air leaks downstream of MAF",
+      "Clean MAF with dedicated MAF cleaner only — never carb cleaner",
+      "Compare MAF readings to MAP/IAC data for consistency"
+    ],
+    "maintenanceTips": [
+      "Use dry panel air filters — oiled filters contaminate the hot wire",
+      "Clean MAF every 15,000 miles if using aftermarket intake",
+      "Inspect duct seal at MAF housing for air leaks"
+    ],
+    "specs": [
+      { "label": "Idle Airflow", "value": "3–6 g/s (warm)" },
+      { "label": "Connector", "value": "5-pin, weatherpack" },
+      { "label": "Cleaning Interval", "value": "Every 15,000 mi or as needed" },
+      { "label": "Duct Clamp", "value": "Do not overtighten — housing is plastic" }
+    ],
+    "resources": [
+      { "title": "CorvetteForum — MAF Tuning & Cleaning", "url": "https://www.corvetteforum.com/forums/c4-tech-performance/" }
+    ],
+    "tags": ["MAF", "lean", "airflow", "fuel trim", "rough idle", "P0171"]
+  },
+  {
+    "id": "lt1-pcm",
+    "vehicleId": "corvette-c4",
+    "name": "PCM / ECM",
+    "description": "The Powertrain Control Module is mounted on the passenger-side firewall behind the glove box area. It controls fuel, spark, emissions, and transmission (if auto). Moisture intrusion and bad grounds are common C4 PCM issues.",
+    "commonIssues": [
+      "Random stalling and no-codes — corroded PCM ground G401",
+      "Multiple simultaneous sensor codes — often wiring or PCM ground",
+      "No-start after rain — moisture in PCM connector",
+      "EPROM checksum errors after chip/tune modifications",
+      "Voltage spikes from failing alternator damaging PCM"
+    ],
+    "diagnosticSteps": [
+      "Locate and clean ground G401 on passenger inner fender",
+      "Inspect PCM connector C100 for bent pins or green corrosion",
+      "Check PCM supply voltage at key-on — steady 12V minimum",
+      "Pull codes with ALDL scanner (8192 baud on 1992 LT1)",
+      "Wiggle-test harness at firewall while monitoring RPM"
+    ],
+    "maintenanceTips": [
+      "Apply dielectric grease to PCM connector during any service",
+      "Ensure firewall grommet seals are intact to prevent cowl water intrusion",
+      "Avoid disconnecting battery during tuning without noting radio presets"
+    ],
+    "specs": [
+      { "label": "Location", "value": "Passenger firewall, behind HVAC" },
+      { "label": "ALDL Baud Rate", "value": "8192 (1992 LT1)" },
+      { "label": "Ground", "value": "G401 — passenger inner fender" },
+      { "label": "Connector", "value": "C100 — 32-pin blue" }
+    ],
+    "resources": [
+      { "title": "SHBOX — LT1 PCM & Wiring", "url": "https://www.shbox.com/1/lt1_wiring.html" }
+    ],
+    "tags": ["PCM", "ECM", "stalling", "electrical", "ground", "codes", "no start"]
+  },
+  {
+    "id": "lt1-battery",
+    "vehicleId": "corvette-c4",
+    "name": "Battery",
+    "description": "The C4 battery is located in the rear compartment area (not in the engine bay on most C4s). A marginal battery or parasitic draw causes no-start and low-voltage drivability issues that affect the PCM and Optispark.",
+    "commonIssues": [
+      "Parasitic draw draining battery overnight — aftermarket accessories",
+      "Corroded positive cable at distribution block",
+      "Weak battery causing hard start and low cranking voltage",
+      "Alternator not charging due to blown fusible link at battery",
+      "Memory saver needed when disconnecting for service"
+    ],
+    "diagnosticSteps": [
+      "Measure resting voltage — 12.4V+ indicates reasonable charge",
+      "Parasitic draw test: <50mA after 20 min sleep is acceptable",
+      "Load test battery — should hold 9.6V+ during 15-second ½ CCA test",
+      "Check fusible links at battery distribution for continuity",
+      "Inspect ground cable from battery to frame and engine block"
+    ],
+    "maintenanceTips": [
+      "Use AGM or quality flooded battery — 700+ CCA recommended",
+      "Clean terminals and apply anti-corrosion spray annually",
+      "Disconnect negative terminal first, reconnect last"
+    ],
+    "specs": [
+      { "label": "CCA Minimum", "value": "700 CCA" },
+      { "label": "Group Size", "value": "Side-post or equivalent (verify fitment)" },
+      { "label": "Parasitic Draw", "value": "<50 mA (normal sleep)" },
+      { "label": "Terminal Torque", "value": "11 lb-ft (side post)" }
+    ],
+    "resources": [
+      { "title": "CorvetteForum — C4 Electrical", "url": "https://www.corvetteforum.com/forums/c4-tech-performance/" }
+    ],
+    "tags": ["battery", "battery drain", "parasitic draw", "no start", "electrical", "charging"]
+  },
+  {
+    "id": "lt1-ps-pump",
+    "vehicleId": "corvette-c4",
+    "name": "Power Steering Pump",
+    "description": "The LT1 power steering pump is a Saginaw-style unit driven by the serpentine belt. It provides hydraulic assist for the rack-and-pinion steering. Low fluid and worn seals are the primary service items.",
+    "commonIssues": [
+      "Whining noise at cold start — low fluid or aeration",
+      "Fluid leak at pump shaft seal or pressure line fittings",
+      "Groaning at full lock — normal but worsens with low fluid",
+      "Belt squeal on cold mornings — glazed belt or low fluid load",
+      "Hard steering at idle — pump wear or belt slip"
+    ],
+    "diagnosticSteps": [
+      "Check fluid level with engine off — use Dexron III fluid only",
+      "Inspect for leaks at pressure hose crimp, rack seals, and pump body",
+      "Listen for whine that changes with steering input — indicates aeration",
+      "Verify belt tension and condition",
+      "Check for collapsed return hose restricting flow"
+    ],
+    "maintenanceTips": [
+      "Use Dexron III ATF — never mix with power steering-specific fluid unless specified",
+      "Replace fluid every 50,000 miles to prevent seal deterioration",
+      "Address leaks promptly — low fluid damages pump and rack"
+    ],
+    "specs": [
+      { "label": "Fluid Type", "value": "Dexron III ATF" },
+      { "label": "Capacity", "value": "~1.5 pints (system)" },
+      { "label": "Pressure Line", "value": "16mm flare fitting" },
+      { "label": "Pulley Bolt", "value": "38 lb-ft" }
+    ],
+    "resources": [
+      { "title": "CorvetteForum — Steering & Suspension", "url": "https://www.corvetteforum.com/forums/c4-tech-performance/" }
+    ],
+    "tags": ["power steering", "whine", "fluid leak", "steering", "pump"]
+  },
+  {
+    "id": "lt1-ac-compressor",
+    "vehicleId": "corvette-c4",
+    "name": "A/C Compressor",
+    "description": "The LT1 A/C compressor is belt-driven and engages via a clutch signal from the PCM/BCM. On the C4, A/C demand also triggers the cooling fans. Compressor failure adds load to the serpentine belt system.",
+    "commonIssues": [
+      "Clutch not engaging — low refrigerant, bad clutch coil, or fuse",
+      "Belt squeal when A/C engages — weak belt tensioner or compressor lockup",
+      "Noisy bearing in compressor pulley",
+      "Refrigerant leak at front shaft seal",
+      "A/C works but fans don't run — separate fan relay issue"
+    ],
+    "diagnosticSteps": [
+      "Verify 12V at compressor clutch connector when A/C commanded on",
+      "Check refrigerant pressure — low side should be 30–40 psi static (system off, warm)",
+      "Listen for clutch click when toggling A/C — no click means electrical issue",
+      "Inspect belt for glazing when A/C loads the system",
+      "Check fuse and A/C relay in underhood center"
+    ],
+    "maintenanceTips": [
+      "Run A/C monthly even in winter to lubricate compressor seals",
+      "Replace receiver/drier when opening system for repair",
+      "Use R134a after retrofit — verify label on evaporator"
+    ],
+    "specs": [
+      { "label": "Refrigerant", "value": "R134a (post-retrofit) / R12 (original)" },
+      { "label": "Oil Type", "value": "PAG 150 (R134a systems)" },
+      { "label": "Charge Amount", "value": "28–32 oz R134a (verify label)" },
+      { "label": "Clutch Air Gap", "value": "0.016–0.050\"" }
+    ],
+    "resources": [
+      { "title": "CorvetteForum — C4 HVAC", "url": "https://www.corvetteforum.com/forums/c4-tech-performance/" }
+    ],
+    "tags": ["AC", "compressor", "belt squeal", "HVAC", "clutch", "refrigerant"]
+  },
+  {
+    "id": "lt1-intake",
+    "vehicleId": "corvette-c4",
+    "name": "Intake Manifold & Plenum",
+    "description": "The LT1 intake manifold uses a composite plenum with metal lower runners. Vacuum leaks at the plenum gasket, PCV system, and brake booster hose are common sources of lean codes and idle issues.",
+    "commonIssues": [
+      "Vacuum leak at plenum-to-manifold gasket — lean codes both banks",
+      "Oil in intake from PCV over-servicing or ring wear",
+      "Cracked PCV hose or broken plastic fittings",
+      "Intake runner gasket leak causing single-bank lean code",
+      "EGR passage carbon buildup causing ping at light load"
+    ],
+    "diagnosticSteps": [
+      "Spray carb cleaner around plenum gasket at idle — RPM change indicates leak",
+      "Smoke test intake system for unmetered air",
+      "Inspect all vacuum hoses at brake booster, FPR, and EGR",
+      "Check PCV valve — should rattle when shaken",
+      "Log fuel trims — sustained +10% or more suggests vacuum leak"
+    ],
+    "maintenanceTips": [
+      "Use plenum gasket with silicone bead on replacement",
+      "Torque plenum bolts in sequence to spec — over-torque cracks composite",
+      "Replace PCV valve every 30,000 miles"
+    ],
+    "specs": [
+      { "label": "Plenum Bolt Torque", "value": "44 lb-in (sequence)" },
+      { "label": "Manifold Gasket", "value": "Fel-Pro 93308 or equivalent" },
+      { "label": "PCV Valve", "value": "Replace every 30,000 mi" },
+      { "label": "Fuel Pressure", "value": "43.5 psi key-on (LT1 F-body/C4)" }
+    ],
+    "resources": [
+      { "title": "SHBOX — LT1 Intake & Vacuum Leaks", "url": "https://www.shbox.com/1/vacuum.html" }
+    ],
+    "tags": ["intake", "vacuum leak", "lean", "plenum", "PCV", "fuel trim", "P0171"]
+  },
+  {
+    "id": "lt1-coolant-sensor",
+    "vehicleId": "corvette-c4",
+    "name": "Coolant Temperature Sensor",
+    "description": "The coolant temperature sensor (CTS) threads into the cylinder head and reports engine temp to the PCM. It affects fuel enrichment, idle speed, fan operation, and gauge reading (via BCM on later models).",
+    "commonIssues": [
+      "Fans not engaging — failed CTS reading low temp",
+      "Hard cold start with black smoke — CTS reading warm when cold",
+      "Temp gauge reads low — sensor drift or wrong resistance curve",
+      "Code P0117/P0118 — circuit low/high",
+      "Poor fuel economy — PCM thinks engine is always cold"
+    ],
+    "diagnosticSteps": [
+      "Read CTS voltage with scan tool — ~1.0V at 195°F, ~3.0V at 68°F",
+      "Compare scan tool temp to IR thermometer at sensor location",
+      "Resistance test: ~2,500Ω at 68°F, ~300Ω at 195°F",
+      "Inspect connector for corrosion at driver-side head",
+      "Verify fan operation by commanding fans with scan tool if available"
+    ],
+    "maintenanceTips": [
+      "Use thread sealant on replacement sensor — NPT threads",
+      "Do not overtighten — 15 lb-ft maximum",
+      "Replace if resistance drifts more than 10% from spec"
+    ],
+    "specs": [
+      { "label": "Thread", "value": "3/8\" NPT" },
+      { "label": "Torque", "value": "15 lb-ft" },
+      { "label": "Resistance @ 68°F", "value": "~2,500 Ω" },
+      { "label": "Resistance @ 195°F", "value": "~300 Ω" }
+    ],
+    "resources": [
+      { "title": "SHBOX — LT1 Sensor Specs", "url": "https://www.shbox.com/1/sensors.html" }
+    ],
+    "tags": ["coolant temp", "sensor", "fans", "overheating", "cold start", "gauge"]
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "460-carb",
+    "vehicleId": "f250-hd",
+    "name": "Motorcraft 2150 Carburetor",
+    "description": "The 7.5L 460 in the 1997 F-250 HD uses a Motorcraft 2150 2-barrel carburetor (on models without EFI). Fuel metering, choke, and accelerator pump circuits are common service areas on high-mileage trucks.",
+    "commonIssues": [
+      "Hard hot start — flooded engine from leaking float needle",
+      "Stalling on deceleration — idle mixture screws out of adjustment",
+      "Rich running and black smoke — stuck choke or float level too high",
+      "Hesitation on acceleration — weak accelerator pump shot",
+      "Vacuum leaks at base gasket or PCV grommet"
+    ],
+    "diagnosticSteps": [
+      "Check choke plate — should be fully open when warm",
+      "Inspect fuel bowl vent and float level through sight plug",
+      "Spray carb cleaner around base gasket at idle for vacuum leak test",
+      "Verify fuel pressure at carb inlet — 6–7 psi for 2150",
+      "Check timing — 10° BTDC @ 800 RPM (warm, vacuum advance connected)"
+    ],
+    "maintenanceTips": [
+      "Rebuild kit every 100,000 miles on daily drivers",
+      "Use inline fuel filter before carb — replace annually",
+      "Set float level per spec after any bowl service"
+    ],
+    "specs": [
+      { "label": "Fuel Pressure", "value": "6–7 psi" },
+      { "label": "Float Level", "value": "0.437\" below top of sight hole" },
+      { "label": "Idle Mixture", "value": "1.5 turns out from seated (baseline)" },
+      { "label": "Air Filter", "value": "FA-1080 or equivalent" }
+    ],
+    "resources": [
+      { "title": "Ford-Trucks.com — 460 Carb Tech", "url": "https://www.ford-trucks.com/forums/forum77/" }
+    ],
+    "tags": ["carburetor", "460", "hard start", "stalling", "rich", "fuel"]
+  },
+  {
+    "id": "460-distributor",
+    "vehicleId": "f250-hd",
+    "name": "Distributor & Ignition",
+    "description": "The 460 uses a traditional hall-effect or points-style distributor depending on year. The 1997 F-250 HD 460 retains a distributor-driven ignition with a TFI module on the distributor body.",
+    "commonIssues": [
+      "No spark — failed TFI module (common heat-related failure)",
+      "Intermittent misfire — cracked distributor cap or rotor tracking",
+      "Timing drift — worn distributor gear (especially with roller cam)",
+      "PIP sensor failure causing stalling",
+      "Corroded spade connectors at TFI module"
+    ],
+    "diagnosticSteps": [
+      "Check for spark at plug wire end during cranking",
+      "Inspect cap and rotor for carbon tracking or moisture",
+      "Test TFI module — swap known-good unit to confirm",
+      "Verify timing with timing light — 10° BTDC spec",
+      "Check SPOUT connector timing advance operation"
+    ],
+    "maintenanceTips": [
+      "Replace cap and rotor every 30,000 miles",
+      "Apply dielectric grease to TFI module connector",
+      "Use bronze distributor gear if running roller cam"
+    ],
+    "specs": [
+      { "label": "Base Timing", "value": "10° BTDC (warm, SPOUT disconnected)" },
+      { "label": "Cap Torque", "value": "Hand tight — do not overtighten clips" },
+      { "label": "Rotor", "value": "Motorcraft FD-113 or equivalent" },
+      { "label": "TFI Module", "value": "Grey module — heat sink to distributor body" }
+    ],
+    "resources": [
+      { "title": "Ford-Trucks.com — 460 Ignition", "url": "https://www.ford-trucks.com/forums/forum77/" }
+    ],
+    "tags": ["ignition", "distributor", "TFI", "no spark", "misfire", "460", "stalling"]
+  },
+  {
+    "id": "460-fuel-pump",
+    "vehicleId": "f250-hd",
+    "name": "Mechanical Fuel Pump",
+    "description": "The 460 uses a cam-driven mechanical fuel pump mounted on the timing cover. It supplies low-pressure fuel to the carburetor. Diaphragm failure can leak fuel into the crankcase.",
+    "commonIssues": [
+      "No fuel delivery — failed pump diaphragm or sheared arm",
+      "Fuel in crankcase — ruptured pump diaphragm",
+      "Intermittent fuel starvation — weak pump or clogged sock filter",
+      "Leaking at mounting gasket",
+      "Squealing pushrod — incorrect pushrod length or wear"
+    ],
+    "diagnosticSteps": [
+      "Verify fuel at carb inlet during cranking — should spray briefly",
+      "Check oil for fuel smell — indicates diaphragm failure",
+      "Inspect pushrod and eccentric for wear",
+      "Replace in-line and sock filters before condemning pump",
+      "Measure fuel pressure at carb — 6–7 psi running"
+    ],
+    "maintenanceTips": [
+      "Replace pump and pushrod together on high-mileage engines",
+      "Always replace mounting gasket — never reuse",
+      "Change oil immediately if fuel contamination suspected"
+    ],
+    "specs": [
+      { "label": "Fuel Pressure", "value": "6–7 psi at carb inlet" },
+      { "label": "Mounting Bolt Torque", "value": "25–30 lb-ft" },
+      { "label": "Pushrod", "value": "5.875\" length (verify for your block)" },
+      { "label": "Filter", "value": "Replace in-line filter every 15,000 mi" }
+    ],
+    "resources": [
+      { "title": "Ford-Trucks.com — 460 Fuel System", "url": "https://www.ford-trucks.com/forums/forum77/" }
+    ],
+    "tags": ["fuel pump", "460", "no start", "fuel in oil", "carburetor", "fuel pressure"]
+  }
+]
